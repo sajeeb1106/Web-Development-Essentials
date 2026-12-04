@@ -6,11 +6,16 @@
     <title>Document</title>
 </head>
 <body>
-    <img id="image" src="sajeeb.jpg">
+    <img id="image" src="sajeeb.jpg" alt="Sajeeb" width="150" height="200"><br>
     <button onclick="ChangeSrc()">Change Image</button>
 
     <script>
-        
+        function ChangeSrc(){
+            var x = document.getElementById("image");
+            x.src = "sajeeb01.jpg";
+            x.width = 200;
+            x.height = 200;
+        }
     </script>
 </body>
 </html>

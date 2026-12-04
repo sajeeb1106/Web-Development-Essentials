@@ -13,9 +13,9 @@
         function myFunction() 
         {
             var w = window.open(); //open a new html document in the same window
-            document.open(); //open a new html document
-            document.write("<h2>Hello, World!</h2>");  //write new content to the document
-            document.close(); //close the document to display the new content
+            w.document.open(); //open a new html document
+            w.document.write("<h2>Hello, World!</h2>");  //write new content to the document
+            w.document.close(); //close the document to display the new content
         }
     </script>
 </body>
