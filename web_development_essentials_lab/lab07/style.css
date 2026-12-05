@@ -33,3 +33,12 @@ button{
     border-radius: 5px;
 }
 
+h3 {
+    background-color: green;
+    color: white;
+    padding: 1px;
+    text-align: center;
+}
+
+
+
