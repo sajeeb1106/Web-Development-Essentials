@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Registration Form</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css"> 
 </head>
 <body>
     <div class="header"><h2>DIU Student Registration</h2></div>
@@ -15,59 +15,55 @@
                     <legend>Student Information</legend>
 
                     <label for="name">Name:</label><br>
-                    <input type="text" id="name" name="name" required><br>
+                    <input type="text" id="name" name="name" required><br><br>
 
                     <label for="email">Email:</label><br>
-                    <input type="email" id="email" name="email" required><br>
+                    <input type="email" id="email" name="email" required><br><br>
 
-                    <label for="dep">Department:</label><br>    
+                    <label for="dep">Department:</label><br>
                     <select id="dep" name="dep" required>
                         <option value="">Select Department</option>
                         <option value="CSE">CSE</option>
                         <option value="CIS">CIS</option>
                         <option value="EEE">EEE</option>
-                        <option value="BBA">BBA</option>
-                        <option value="ENG">ENG</option>
-                    </select><br>
+                        <option value="MCT">MCT</option>
+                        <option value="NFE">NFE</option>
+                    </select><br><br>
 
-                    <label for="CGPA">CGPA:</label><br>
-                    <input type="number" id="CGPA" name="CGPA" step="0.01" min="0" max="4" required><br>
+                    <label for="cgpa">CGPA:</label><br>
+                    <input type="number" id="cgpa" name="cgpa" step="0.01" min="0" max="4" required><br><br>
 
                     <label for="gender">Gender:</label><br>
-                    <input type="radio" id="male" name="gender" value="Male">
+                    <input type="radio" id="male" name="gender" value="male">
                     <label for="male">Male</label><br>
-                    <input type="radio" id="female" name="gender" value="Female">
-                    <label for="female">Female</label><br>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label><br><br>
 
-                    <button type="submit">Add Student</button><br><br>
-
+                    <button type="submit">Add Student</button>
                 </fieldset>
             </form>
-
-            <h3 id="list">Registered Students</h3>
-            <table border="1" id="studentTable">
-                <thead>
-                    <tr>
-                        <th>Name</th>
-                        <th>Email</th>
-                        <th>Department</th>
-                        <th>CGPA</th>
-                        <th>Gender</th>
-                        <th>Actions</th>
-                    </tr>
-                </thead>
-                <tbody id="tbody">
-                    <!-- Student rows will be added here -->
-                </tbody>
-                <tfoot>
-                    <tr>
-                        <td colspan="6" id="summary">No Students Yet</td>
-                    </tr>
-                </tfoot>
-            </table>
         </div>
     </div>
 
-    <script src="app.js"></script>
+    <h3 id="list">Registered Students</h3>
+    <table border="1" id="student table">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Department</th>
+                <th>CGPA</th>
+                <th>Gender</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+        <tfoot>
+            <tr>
+                <td colspan="6" id="summary">No Student Yet</td>
+            </tr>
+        </tfoot>
+    </table>
+        <script src="app.js"></script>
 </body>
 </html>

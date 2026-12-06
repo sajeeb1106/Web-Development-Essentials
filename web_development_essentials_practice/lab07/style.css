@@ -1,0 +1,43 @@
+body {
+    font-family:'Times New Roman', Times, serif;
+}
+
+.header {
+    background-color: green;
+    color: white;
+    text-align: center;
+    padding: 1px;
+    border-radius: 5px;
+}
+
+.container {
+    display: flex;
+}
+
+.main-content {
+    flex: 1;
+    padding: 5px;
+    margin-right: 50px;
+    margin-left: 50px;
+}
+
+fieldset {
+    border: 2px solid green;
+    border-radius: 5px;
+    padding: 15px;
+}
+
+button {
+    background-color: green;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+h3 {
+    background-color: green;
+    color: white;
+    text-align: center;
+    padding: 1px;
+    border-radius: 5px;
+}

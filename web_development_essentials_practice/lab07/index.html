@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <div class="header"><h2>DIU Student Registration</h2></div>
+    <div class="container">
+        <div class="main-content">
+            <form id="form" onsubmit="addStudent(event)">
+                <fieldset>
+                    <legend>Student Information</legend>
+
+                    <label for="name">Name:</label><br>
+                    <input type="text" id="name" name="name" required><br><br>
+
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" required><br><br>
+
+                    <label for="dep">Department:</label><br>
+                    <select id="dep" name="dep" required>
+                        <option value="">Select Department</option>
+                        <option value="CSE">CSE</option>
+                        <option value="CIS">CIS</option>
+                        <option value="EEE">EEE</option>
+                        <option value="MCT">MCT</option>
+                        <option value="NFE">NFE</option>
+                    </select><br><br>
+
+                    <label for="cgpa">CGPA:</label><br>
+                    <input type="number" id="cgpa" name="cgpa" step="0.01" min="0" max="4" required><br><br>
+
+                    <label for="gender">Gender:</label><br>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label><br>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label><br><br>
+
+                    <button type="submit">Add Student</button>
+                </fieldset>
+            </form>
+        </div>
+    </div>
+
+    <h3 id="list">Registered Students</h3>
+    <table border="1" id="student table">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Department</th>
+                <th>CGPA</th>
+                <th>Gender</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+        <tfoot>
+            <tr>
+                <td colspan="6" id="summary">No Student Yet</td>
+            </tr>
+        </tfoot>
+    </table>
+        <script src="app.js"></script>
+</body>
+</html>
