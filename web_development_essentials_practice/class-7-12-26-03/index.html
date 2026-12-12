@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Class 10 Attendance</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="attendance-card">
+
+    <header class="card-header">
+      <h2>Class 10 Attendance</h2>
+    </header>
+
+    <section class="student-list" id="studentList" aria-label="Student attendance list">
+      <label class="student-row">
+        <span class="student-info">
+          <span class="student-indicator"></span>
+        <span class="student-name">Rahim</span></span>
+        <span class="status-wrap"><input class="attendance-toggle" type="checkbox" checked aria-label="Mark Rahim present"><span class="status">Present</span></span>
+      </label>
+      <label class="student-row">
+        <span class="student-info"><span class="student-indicator"></span><span class="student-name">Karim</span></span>
+        <span class="status-wrap"><input class="attendance-toggle" type="checkbox" aria-label="Mark Karim present"><span class="status">Absent</span></span>
+      </label>
+      <label class="student-row">
+        <span class="student-info"><span class="student-indicator"></span><span class="student-name">Nusrat</span></span>
+        <span class="status-wrap"><input class="attendance-toggle" type="checkbox" checked aria-label="Mark Nusrat present"><span class="status">Present</span></span>
+      </label>
+      <label class="student-row">
+        <span class="student-info"><span class="student-indicator"></span><span class="student-name">Sadia</span></span>
+        <span class="status-wrap"><input class="attendance-toggle" type="checkbox" checked aria-label="Mark Sadia present"><span class="status">Present</span></span>
+      </label>
+      <label class="student-row">
+        <span class="student-info"><span class="student-indicator"></span><span class="student-name">Tanvir</span></span>
+        <span class="status-wrap"><input class="attendance-toggle" type="checkbox" aria-label="Mark Tanvir present"><span class="status">Absent</span></span>
+      </label>
+    </section>
+
+    <div class="bottom-actions">
+      <button class="btn btn-primary" id="checkAttendanceBtn" type="button">Check Attendance</button>
+    </div>
+
+    <section class="summary" aria-live="polite">
+      <div class="summary-item present-summary"><span class="summary-label">Present</span><strong id="presentCount">3</strong></div>
+      <span class="summary-divider">|</span>
+      <div class="summary-item absent-summary"><span class="summary-label">Absent</span><strong id="absentCount">2</strong></div>
+      <span class="summary-divider">|</span>
+      <div class="summary-item total-summary"><span class="summary-label">Total</span><strong id="totalCount">5</strong></div>
+    </section>
+    <p class="feedback" id="feedback" role="status"></p>
+  </main>
+</body>
+</html>
