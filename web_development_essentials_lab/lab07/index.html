@@ -42,28 +42,28 @@
                     <button type="submit">Add Student</button>
                 </fieldset>
             </form>
+
+            <h3>Student list</h3>
+            <table border="1" id="student-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Name</th>
+                        <th>Department</th>
+                        <th>Gender</th>
+                        <th>CGPA</th>                    
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="tbody"></tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="6" id="summary">No Student Yet</td>
+                    </tr>
+                </tfoot>
+            </table>
         </div>
     </div>
-
-    <h3>Registered Students</h3>
-    <table border="1" id="student-table">
-        <thead>
-            <tr>
-                <th>Name</th>
-                <th>Email</th>
-                <th>Department</th>
-                <th>CGPA</th>
-                <th>Gender</th>
-                <th>Actions</th>
-            </tr>
-        </thead>
-        <tbody id="tbody"></tbody>
-        <tfoot>
-            <tr>
-                <td colspan="6" id="summary">No Student Yet</td>
-            </tr>
-        </tfoot>
-    </table>
     
     <script src="app.js"></script>
 </body>
