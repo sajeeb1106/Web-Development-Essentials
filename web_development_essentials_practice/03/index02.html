@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    button{
+        background-color: green;
+        color: white;
+        padding: 10px;
+        border-radius: 5px;
+    }
+</style>
+<body>
+    <button onclick="giveAdvice()">Get Advice</button>
+
+    <script>
+        function giveAdvice()
+        {
+            var temp = 24;
+            var msg;
+
+            if(temp < 15)
+            {
+                msg = "It is cold in Dhaka. Wear Jacket";
+            }
+            else if(temp >= 15 && temp < 30)
+            {
+                msg = "The weather in Dhaka is nice. Enjoy your day.";
+            }
+            else
+            {
+                msg = "It is hot in Dhaka. Drink plenty water.";
+            }
+
+            var msg01 = msg + "<br> Temperature: " + temp + " C";
+            var msg02 = msg + "\nTemperature: " + temp + " C";
+            
+            document.write(msg01);
+            alert(msg02);
+        }
+    </script>
+</body>
+</html>

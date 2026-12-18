@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-color: beige;
+    }
+    h2, dt{
+        color: darkred;
+    }
+    dd{
+        color: darkblue;
+    }
+    button{
+        background-color: darkred;
+        color: white;
+        padding: 10px;
+        border-radius: 5px;
+    }
+</style>
+<body>
+    <h2>Weekend Movie List</h2>
+
+    <dl>
+        <dt>The Lion King</dt>
+            <dd>Genre: Animation</dd>
+            <dd>Watch with: Family</dd>
+        <dt>Inception</dt>
+            <dd>Genre: Sci-Fi</dd>
+            <dd>Watch with: Friends</dd>
+        <dt>Interstellar</dt>
+            <dd>Genre: Sci-Fi</dd>
+            <dd>Watch with: Spouse</dd>
+        <dt>The Dark Knight</dt>
+            <dd>Genre: Action</dd>
+            <dd>Watch with: Friends</dd>
+    </dl>
+
+    <button onclick="showMovie()">Show Movie List</button>
+    <script>
+        function showMovie()
+        {
+            var title = document.getElementsByTagName("dt");
+            var list = [];
+            for(var i=0; i<title.length; i++)
+            {
+                list += (i+1)+". "+title[i].innerHTML + "<br>";
+            }
+            document.getElementById("result").innerHTML = "You plan to watch " + title.length + " movies:<br>" + list;
+        }
+    </script>
+    <p id="result"></p>
+</body>
+</html>

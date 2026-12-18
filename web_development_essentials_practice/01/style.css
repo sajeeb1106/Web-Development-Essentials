@@ -1,0 +1,21 @@
+body{
+    background-color: beige;
+}
+
+dt{
+    font-weight: bold;
+    color: darkred;
+}
+
+dd{
+    color: darkblue;
+}
+
+button{
+    background-color: darkred;
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
