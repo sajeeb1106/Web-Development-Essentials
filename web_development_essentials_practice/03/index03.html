@@ -6,6 +6,32 @@
     <title>Document</title>
 </head>
 <body>
-    
+    <input id="studentName" placeholder="Student Name"/><br><br>
+    <input id="marks" placeholder="Student Marks"/><br><br>
+
+    <button onclick="checkResult()">Check Result</button>
+    <script>
+        function checkResult()
+        {
+            let name = document.getElementById("studentName").value;
+            let mark = Number(document.getElementById("marks").value);
+
+            let result;
+
+            if(mark >= 40)
+            {
+                result = name + " Passed";
+            }
+            else
+            {
+                result = name + " Failed";
+            }
+            document.getElementById("result").innerHTML = result;
+
+            alert(result);
+        }
+    </script>
+
+    <p id="result"></p>
 </body>
 </html>
